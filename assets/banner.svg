@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 200" width="840" height="200" role="img" aria-labelledby="title">
+  <title id="title">o937a</title>
+
+  <!-- Solid card, so the cream strokes stay readable on light and dark pages. -->
+  <rect x="1" y="1" width="838" height="198" rx="12" fill="#282828"/>
+
+  <defs>
+    <path id="foot" d="M114 197 C114 207 106 210 96 210 C86 210 80 208 80 203 C80 197 90 192 100 191"/>
+    <path id="flipper" d="M73 109 C57 121 45 143 45 163 C45 172 53 173 57 166 C61 159 64 154 66 147"/>
+  </defs>
+
+  <!-- Penguin: paired parts are drawn once and mirrored around x = 120. -->
+  <g transform="translate(166 2) scale(0.8)">
+    <g fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+      <g stroke="#fe8019">
+        <use href="#foot"/>
+        <use href="#foot" transform="matrix(-1 0 0 1 240 0)"/>
+      </g>
+      <g stroke="#ebdbb2">
+        <use href="#flipper"/>
+        <use href="#flipper" transform="matrix(-1 0 0 1 240 0)"/>
+        <path fill="#282828" d="M120 36 C92 36 77 57 77 84 C77 104 65 118 65 147 C65 180 88 198 120 198 C152 198 175 180 175 147 C175 118 163 104 163 84 C163 57 148 36 120 36 Z"/>
+        <path d="M120 74 C114 62 91 62 90 83 C89 97 98 102 95 112 C87 122 82 133 82 148 C82 173 98 186 120 186 C142 186 158 173 158 148 C158 133 153 122 145 112 C142 102 151 97 150 83 C149 62 126 62 120 74 Z"/>
+      </g>
+      <path stroke="#fe8019" d="M110 96 Q120 89 130 96 L120 108 Z"/>
+    </g>
+    <g fill="#ebdbb2">
+      <circle cx="105" cy="84" r="4.5"/>
+      <circle cx="135" cy="84" r="4.5"/>
+    </g>
+  </g>
+
+  <text x="372" y="123" fill="#ebdbb2" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="68" font-weight="600">o937a</text>
+  <!-- Terminal cursor. -->
+  <rect x="592" y="72" width="26" height="54" fill="#fe8019"/>
+</svg>

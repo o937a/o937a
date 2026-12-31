@@ -1,0 +1,8 @@
+.DS_Store
+
+# Secrets, keys and captures
+.env*
+*.p8
+*.p12
+*.pem
+*.har
